@@ -1,0 +1,4 @@
+interface:
+  display_name: "Price-Linked Investment Advisor"
+  short_description: "Turn thesis evidence into price-aware research decisions"
+  default_prompt: "Use $price-linked-investment-advisor to analyze this transcript or research note, verify current price and key facts, challenge any supplied target price with adverse evidence and a management-capability review, and return a price-linked decision with valuation range, risks, and invalidation conditions."
